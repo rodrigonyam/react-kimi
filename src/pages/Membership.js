@@ -4,6 +4,7 @@ import { Check, X } from 'lucide-react';
 
 const Membership = () => {
   const [selectedPlan, setSelectedPlan] = useState(null);
+  // eslint-disable-next-line no-unused-vars
 
   const plans = [
     {
