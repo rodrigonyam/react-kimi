@@ -1,6 +1,6 @@
 // pages/Products.js
 import React, { useState } from 'react';
-import { ShoppingCart, Star, Filter } from 'lucide-react';
+import { ShoppingCart, Star } from 'lucide-react';
 
 const Products = () => {
   const [products] = useState([
